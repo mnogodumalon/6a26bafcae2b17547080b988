@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "forms": [
+    {
+      "entity": "verfuegbarkeit",
+      "app_id": "6a26bab99437fa5a1ecc381a",
+      "path": "/rest/apps/6a26bab99437fa5a1ecc381a/records",
+      "allowed_fields": [
+        "datum",
+        "startzeit",
+        "endzeit",
+        "status",
+        "bemerkung"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Verfügbarkeit — Formular"
+    },
+    {
+      "entity": "firmenbuchung",
+      "app_id": "6a26bac22cd5b0d6074d48a1",
+      "path": "/rest/apps/6a26bac22cd5b0d6074d48a1/records",
+      "allowed_fields": [
+        "firmenname",
+        "ansprechpartner_vorname",
+        "ansprechpartner_nachname",
+        "ansprechpartner_position",
+        "email",
+        "telefon",
+        "strasse",
+        "hausnummer",
+        "plz",
+        "ort",
+        "leistung",
+        "mitarbeiter_gesamt",
+        "anzahl_massagen",
+        "gesamtdauer",
+        "gesamtkosten",
+        "termin",
+        "raum_etage",
+        "bemerkungen",
+        "bestaetigung_checkbox"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Firmenbuchung — Formular"
+    },
+    {
+      "entity": "bgm_anfrage",
+      "app_id": "6a26bac9f2b9e804ebca5b70",
+      "path": "/rest/apps/6a26bac9f2b9e804ebca5b70/records",
+      "allowed_fields": [
+        "bgm_firmenname",
+        "bgm_vorname",
+        "bgm_nachname",
+        "bgm_email",
+        "bgm_telefon",
+        "bgm_mitarbeiter_anzahl",
+        "bgm_paket",
+        "bgm_nachricht"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "BGM-Anfrage — Formular"
+    },
+    {
+      "entity": "mitarbeiterbuchung",
+      "app_id": "6a26bacc6254dd2ba53cffd1",
+      "path": "/rest/apps/6a26bacc6254dd2ba53cffd1/records",
+      "allowed_fields": [
+        "nachname",
+        "mitarbeiter_email",
+        "zeitslot",
+        "massagepraeferenz",
+        "vorname",
+        "gesundheitshinweis"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Mitarbeiterbuchung — Formular"
+    },
+    {
+      "entity": "admin_uebersicht",
+      "app_id": "6a26bacf77cd0481b64e465c",
+      "path": "/rest/apps/6a26bacf77cd0481b64e465c/records",
+      "allowed_fields": [
+        "mitarbeiterbuchungen",
+        "erwarteter_umsatz",
+        "rechnungsstatus",
+        "admin_notizen",
+        "uebersicht_datum"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Admin-Übersicht — Formular"
+    }
+  ]
+}

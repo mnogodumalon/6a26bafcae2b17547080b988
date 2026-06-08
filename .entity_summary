@@ -1,0 +1,8 @@
+- Verfügbarkeit (verfuegbarkeit): datum[date/date], startzeit[string/text], endzeit[string/text], status[lookup/radio], bemerkung[string/textarea]
+- Firmenbuchung (firmenbuchung): firmenname[string/text], ansprechpartner_vorname[string/text], ansprechpartner_nachname[string/text], ansprechpartner_position[string/text], email[string/email], telefon[string/tel], strasse[string/text], hausnummer[string/text], plz[string/text], ort[string/text], leistung[lookup/select], mitarbeiter_gesamt[number], anzahl_massagen[number], gesamtdauer[string/text], gesamtkosten[string/text], termin[date/datetimeminute], raum_etage[string/text], bemerkungen[string/textarea], bestaetigung_checkbox[bool]
+- BGM-Anfrage (bgm_anfrage): bgm_firmenname[string/text], bgm_vorname[string/text], bgm_nachname[string/text], bgm_email[string/email], bgm_telefon[string/tel], bgm_mitarbeiter_anzahl[number], bgm_paket[lookup/radio], bgm_nachricht[string/textarea]
+- Mitarbeiterbuchung (mitarbeiterbuchung): nachname[string/text], mitarbeiter_email[string/email], firmenbuchung[applookup/select], zeitslot[date/datetimeminute], massagepraeferenz[multiplelookup/checkbox], vorname[string/text], gesundheitshinweis[bool]
+  → firmenbuchung links to app_id 6a26bac22cd5b0d6074d48a1
+- Admin-Übersicht (admin_uebersicht): admin_firmenbuchung[applookup/select], mitarbeiterbuchungen[multipleapplookup/select], erwarteter_umsatz[string/text], rechnungsstatus[lookup/select], rechnung_pdf[file], admin_notizen[string/textarea], uebersicht_datum[date/date]
+  → admin_firmenbuchung links to app_id 6a26bac22cd5b0d6074d48a1
+  → mitarbeiterbuchungen links to app_id 6a26bacc6254dd2ba53cffd1

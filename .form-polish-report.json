@@ -1,0 +1,34 @@
+{
+  "entities": {
+    "Verfügbarkeit": {
+      "placeholders_set": 5,
+      "defaults_keys": ["datum", "status"],
+      "computed_keys": [],
+      "reason": "Reine Zeitfenster-Stammdaten, kein Preis oder Berechnung; Datum als today, Status als Verfügbar-Default"
+    },
+    "Firmenbuchung": {
+      "placeholders_set": 17,
+      "defaults_keys": ["termin", "leistung"],
+      "computed_keys": [],
+      "reason": "Geschäftsbuchung mit Personendaten und Leistungs-Lookup; kein applookup auf Preistabelle → keine berechenbare gesamtkosten/gesamtdauer Formel (würde fragile Heuristik erfordern); Termin als today+withTime, Leistung als erster Eintrag"
+    },
+    "BGM-Anfrage": {
+      "placeholders_set": 8,
+      "defaults_keys": ["bgm_paket"],
+      "computed_keys": [],
+      "reason": "Reine Kontaktanfrage (Firmendaten + Nachricht), kein Preis, kein Applookup; BGM-Paket Default auf erstem Eintrag"
+    },
+    "Mitarbeiterbuchung": {
+      "placeholders_set": 7,
+      "defaults_keys": ["zeitslot", "gesundheitshinweis"],
+      "computed_keys": [],
+      "reason": "Einzelbuchung via Firmenbuchung-Applookup; nur Termins- und Präferenz-Daten; Zeitslot als today+withTime, Gesundheitshinweis als true"
+    },
+    "Admin-Übersicht": {
+      "placeholders_set": 6,
+      "defaults_keys": ["uebersicht_datum", "rechnungsstatus"],
+      "computed_keys": [],
+      "reason": "Reine Admin-Verwaltungsfläche mit Lookups und Notizen; kein kalkulierbarer Umsatz (Preisinformationen fehlen); Datum als today, Rechnungsstatus als Offen"
+    }
+  }
+}

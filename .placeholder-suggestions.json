@@ -1,0 +1,56 @@
+{
+  "VerfuegbarkeitDialog.tsx": {
+    "datum": "z. B. 15.06.2026",
+    "startzeit": "z. B. 09:00",
+    "endzeit": "z. B. 17:00",
+    "status": "Verfügbar oder blockiert?",
+    "bemerkung": "Grund für Blockierung, Sonderwünsche, Anmerkungen..."
+  },
+  "FirmenbuchungDialog.tsx": {
+    "firmenname": "z. B. TechCorp GmbH",
+    "ansprechpartner_vorname": "z. B. Max",
+    "ansprechpartner_nachname": "z. B. Müller",
+    "ansprechpartner_position": "z. B. HR-Leiter",
+    "email": "z. B. max@example.com",
+    "telefon": "z. B. +49 351 123456",
+    "strasse": "z. B. Hauptstraße",
+    "hausnummer": "z. B. 42",
+    "plz": "z. B. 95326",
+    "ort": "z. B. Kulmbach",
+    "leistung": "Welche Leistung?",
+    "mitarbeiter_gesamt": "z. B. 50",
+    "anzahl_massagen": "z. B. 15",
+    "gesamtdauer": "Wird berechnet",
+    "gesamtkosten": "Wird berechnet",
+    "termin": "Wann soll es stattfinden?",
+    "raum_etage": "z. B. EG links",
+    "bemerkungen": "Parkplatz, Zugang, Allergien, Besonderheiten..."
+  },
+  "BgmAnfrageDialog.tsx": {
+    "bgm_firmenname": "z. B. Wellness AG",
+    "bgm_vorname": "z. B. Anna",
+    "bgm_nachname": "z. B. Schmidt",
+    "bgm_email": "z. B. anna@example.com",
+    "bgm_telefon": "z. B. +49 351 654321",
+    "bgm_mitarbeiter_anzahl": "z. B. 200",
+    "bgm_paket": "Welches Paket interessiert?",
+    "bgm_nachricht": "Budget, Termine, spezielle Wünsche, Fragen..."
+  },
+  "MitarbeiterbuchungDialog.tsx": {
+    "nachname": "z. B. Becker",
+    "vorname": "z. B. Sarah",
+    "mitarbeiter_email": "z. B. sarah@example.com",
+    "firmenbuchung": "Aus welcher Buchung?",
+    "zeitslot": "Wann möchtest du massiert werden?",
+    "massagepraeferenz": "Nacken, Rücken oder Arme?",
+    "gesundheitshinweis": "Bestätigst du die Gesundheit?"
+  },
+  "AdminUebersichtDialog.tsx": {
+    "uebersicht_datum": "z. B. 15.06.2026",
+    "admin_firmenbuchung": "Welche Buchung?",
+    "mitarbeiterbuchungen": "Welche Mitarbeiterbuchungen gehören dazu?",
+    "rechnungsstatus": "Welcher Status?",
+    "erwarteter_umsatz": "z. B. 1200,00 €",
+    "admin_notizen": "Interne Notizen, Besonderheiten, Follow-ups..."
+  }
+}
